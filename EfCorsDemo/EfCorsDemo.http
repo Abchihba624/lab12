@@ -1,0 +1,6 @@
+@EfCorsDemo_HostAddress = http://localhost:5199
+
+GET {{EfCorsDemo_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

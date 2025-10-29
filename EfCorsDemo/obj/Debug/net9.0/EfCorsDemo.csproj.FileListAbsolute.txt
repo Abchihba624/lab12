@@ -1,0 +1,8 @@
+C:\Users\kiril\EfCorsDemo\obj\Debug\net9.0\EfCorsDemo.csproj.AssemblyReference.cache
+C:\Users\kiril\EfCorsDemo\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\kiril\EfCorsDemo\obj\Debug\net9.0\EfCorsDemo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kiril\EfCorsDemo\obj\Debug\net9.0\EfCorsDemo.AssemblyInfoInputs.cache
+C:\Users\kiril\EfCorsDemo\obj\Debug\net9.0\EfCorsDemo.AssemblyInfo.cs
+C:\Users\kiril\EfCorsDemo\obj\Debug\net9.0\EfCorsDemo.csproj.CoreCompileInputs.cache
+C:\Users\kiril\EfCorsDemo\obj\Debug\net9.0\EfCorsDemo.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\kiril\EfCorsDemo\obj\Debug\net9.0\EfCorsDemo.MvcApplicationPartsAssemblyInfo.cache
